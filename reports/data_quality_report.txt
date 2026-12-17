@@ -1,0 +1,11 @@
+
+MUTUAL FUND ANALYTICS - DATA QUALITY REPORT
+
+Total Funds: 40
+Total NAV Records: 46000
+Missing AMFI Codes: 0
+Duplicate Fund Codes: 0
+Duplicate NAV Records: 0
+Missing Values in Fund Master: 0
+
+AMFI Validation Passed: True
